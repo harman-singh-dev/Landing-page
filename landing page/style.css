@@ -1,0 +1,133 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+    background-color:black;
+    padding:20px 60px;
+    position:sticky;
+    top:0;
+}
+li{
+background-color: rgb(55, 0, 255);
+}
+ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+.hero{
+    height:90vh;
+     display:flex;
+     justify-content:center;align-items:center;
+     text-align:center;
+}
+.hero-text h1{
+    font-size:70px;
+}
+.hero-text p{
+    margin:20px 0;
+}
+.button{
+     padding:14px 28px;
+    border:none;
+    border-radius:8px;
+    background-color:white;
+    color:black;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+button{
+    padding:14px 28px;
+    border:none;
+    border-radius:8px;
+    background-color:white;
+    color:black;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+button:hover{
+    background-color:black;
+    color:white;
+    transform: translateY(-3px);
+    transition:0.3s;
+}
+body{
+    font-family:'Poppins', sans-serif;
+    background:linear-gradient(to right, #141e30, #243b55);
+    color:white;
+}
+.about{
+    padding: 100px 60px;
+    text-align: center;
+}
+.about h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+
+}
+.about p{
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+}
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+    ul{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .hero-text h1{
+        font-size: 35px;
+    }
+    nav,
+    .about {
+        padding: 20px;
+    }
+}
+.projects{
+    padding: 100px 60px;
+    text-align: center;
+}
+.projects h2{
+    font-size: 40 px;
+    margin-bottom: 50px;
+}
+.project-container{
+    display:flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.card{
+    background-color: rgba(255,255,255,0.1);
+    padding: 30px;
+    width: 400px;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 8px 5px 5px rgba(0,0,0,0.3);
+}
+.card:hover{
+    transform: translateY(-10px);
+}
+html{
+    scroll-behavior: smooth;
+
+}
+footer{
+ text-align: center;
+ padding: 30px;
+ background-color: rgba(0,0,0,0.2);
+}
