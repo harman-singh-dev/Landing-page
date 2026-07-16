@@ -3,6 +3,18 @@
     padding:0;
     box-sizing:border-box;
 }
+.division{
+    border:5px solid rgb(167, 167, 167);
+}
+body.light .division{
+    border:5px solid rgb(228, 228, 228);
+}
+.border{
+    border:2px solid rgb(50, 53, 109);
+}
+body.light .border{
+     border:2px solid rgb(200, 202, 248);
+}
 nav{
     display:flex;
     justify-content:space-between;
@@ -13,8 +25,15 @@ nav{
     position:sticky;
     top:0;
 }
+body.light nav{
+    color:black;;
+    background-color:white;
+}
 li{
 background-color: rgb(55, 0, 255);
+}
+body.light li{
+    background-color: rgb(204, 190, 253);
 }
 ul{
     list-style:none;
@@ -29,6 +48,7 @@ ul{
 }
 .hero-text h1{
     font-size:70px;
+    margin-bottom:-20px;
 }
 .hero-text p{
     margin:20px 0;
@@ -44,7 +64,14 @@ ul{
     cursor:pointer;
     transition:0.3s;
 }
-button{
+body.light .button{
+    background-color:black;
+    color:white;
+}
+#theme-button{
+
+}
+#btn{
     padding:14px 28px;
     border:none;
     border-radius:8px;
@@ -55,24 +82,36 @@ button{
     cursor:pointer;
     transition:0.3s;
 }
-button:hover{
+body.light #btn{
+       background-color:black;
+    color:white;
+}
+#btn:hover{
     background-color:black;
     color:white;
     transform: translateY(-3px);
     transition:0.3s;
+}
+body.light #btn:hover{
+         background-color:white;
+    color:black;
 }
 body{
     font-family:'Poppins', sans-serif;
     background:linear-gradient(to right, #141e30, #243b55);
     color:white;
 }
+body.light{
+background: white;
+color:black;
+}
 .about{
     padding: 100px 60px;
     text-align: center;
 }
-.about h2{
-    font-size: 40px;
-    margin-bottom: 20px;
+.about h1{
+    font-size: 50px;
+    
 
 }
 .about p{
@@ -101,8 +140,8 @@ body{
     padding: 100px 60px;
     text-align: center;
 }
-.projects h2{
-    font-size: 40 px;
+.projects h1{
+    font-size: 50px;
     margin-bottom: 50px;
 }
 .project-container{
@@ -119,8 +158,32 @@ body{
     transition: 0.3s;
     box-shadow: 8px 5px 5px rgba(0,0,0,0.3);
 }
+body.light .card{
+     background-color: rgba(255, 255, 255, 0.611);
+}
 .card:hover{
     transform: translateY(-10px);
+}
+.card:hover p{
+    color: rgb(0, 0, 173);
+    font-weight: 600;
+}
+body.light .card:hover p{
+    color: rgb(124, 124, 184);
+}
+.card:hover h3{
+    color: black;
+}
+body.light .card:hover h3{
+    color:rgb(0, 0, 0);
+}
+.card:hover{
+    background-color: blue;
+    width: 500px;
+    padding: 50px;
+}
+body.light .card:hover{
+     background-color: rgb(245,245,245);
 }
 html{
     scroll-behavior: smooth;
@@ -130,4 +193,8 @@ footer{
  text-align: center;
  padding: 30px;
  background-color: rgba(0,0,0,0.2);
+}
+
+body.light footer{
+background-color: rgba(167, 167, 167, 0.2);
 }

@@ -11,39 +11,41 @@
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="style.css">
     </head>
-    <body>
+    <body id="theme">
+        <hr class="border">
 <nav>
     <h2> harman </h2>
      <ul>
-        <li  class="button"> home</li>
-        <li  class="button"> about</li>
-        <li  class="button"> projects </li>
-        <li  class="button"> contact</li>
-     </ul>
+        <li  class="button" id="button1"> home</li>
+        <li  class="button" id="button2"> about</li>
+        <li  class="button" id="button3"> projects </li>
+        <li  class="button" id="button4"> contacts </li>
+        <button  class="button" type="button" id="theme-button">Dark Mode</button>    </ul>
 </nav>
-
-<section class="hero">  
+<hr class="border">
+<section class="hero" id="hero">  
     <div class="hero-text">
-        <h1> Future Full Stack Developer </h1>
-        <p>
+        <h1 id="title"> Future Full Stack Developer </h1>
+        <p id="description">
+            
             I am working learning web development and buildings projects step by step.
             I am learning full stack development.
         </p>
-<button>
+<button id="btn">
     explore projects 
 </button>
     </div>
 </section>
-
-<section class="about">
-    <h2> about me </h2>
+<hr class="division">
+<section class="about" id="about">
+    <h1> About me </h1>
     <p>
         I am bca student learning full stack web development step by step.
     </p>
 </section>
-
-<section class="projects">
-<h2> My Projects </h2>
+<hr class="division">
+<section class="projects" id="projects">
+<h1> My Projects </h1>
 <div class="project-container">
     <div class="card">
         <h3> landing page </h3>
@@ -71,8 +73,11 @@
     </div>
 </div>
 </section>
+<hr class="border">
     <footer>
     <p> &copy; 2026 Harman. All rights reserved. </p>
     </footer>
+   <hr class="border">
+     <script src="script.js"></script>
     </body>
     </html> 
